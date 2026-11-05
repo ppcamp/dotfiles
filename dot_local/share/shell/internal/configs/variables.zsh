@@ -38,6 +38,7 @@ ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 #                                     hl
 # pager used by hl (github.com/pamburus/hl); -R keeps ANSI colors, -S chops long lines
 export HL_PAGER='less -RS'
+export HL_PAGING='always'
 
 ################################################################################
 #                                   ASDF
