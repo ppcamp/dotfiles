@@ -35,6 +35,11 @@ fi
 ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 
 ################################################################################
+#                                     hl
+# pager used by hl (github.com/pamburus/hl); -R keeps ANSI colors, -S chops long lines
+export HL_PAGER='less -RS'
+
+################################################################################
 #                                   ASDF
 export ASDF_DATA_DIR="$HOME/.local/share/asdf"
 export PATH="$ASDF_DATA_DIR/shims:$PATH"
