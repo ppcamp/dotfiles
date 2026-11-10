@@ -1,6 +1,9 @@
 -- vim: ts=2 sts=2 sw=2 et
 
-State.map("<Esc>", "<cmd>nohlsearch<CR>", "Clear search highlights")
+State.map("<Esc>", function()
+  vim.cmd.nohlsearch()
+  vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1)
+end, "Clear search highlights and multicursors")
 State.map("<Esc><Esc>", "<C-\\><C-n>", "Exit terminal mode", "t")
 State.map("<leader>%", ":vsplit<CR>", { desc = "Split vertically", icon = State.icons.ui.VerticalSplit })
 State.map("<leader>e", ":enew<CR>", { desc = "New buffer", icon = State.icons.ui.File })
