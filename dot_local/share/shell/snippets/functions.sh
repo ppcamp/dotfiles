@@ -123,3 +123,10 @@ git() {
 
   echoerr "no worktree for '$name'"
 }
+
+sdd() {
+  local opts=()
+  while [[ $1 == -* ]]; do opts+=("$1"); shift; done   # flags (-i, -i.bak, ...)
+  local code=$1; shift                                 # regex/código
+  perl -0777 -p "${opts[@]}" -e "$code" -- "$@"        # arquivos (ou stdin)
+}
