@@ -173,8 +173,8 @@ alias docker-start="docker ps -f 'status=exited' --format '{{.ID}}\t{{.Names}}' 
 alias watch='watchexec'
 
 ### gopass
-alias pass='gopass --alsoclip --yes'
-alias otp='gopass otp --alsoclip -o'
+#alias pass='gopass --alsoclip --yes'
+#alias otp='gopass otp --alsoclip -o'
 
 ### system
 alias fixscreen='sudo systemctl restart gdm3'
@@ -183,7 +183,11 @@ alias reboot='sudo systemctl reboot'
 ### netcat improved
 alias nc='ncat'
 alias receive='ncat -l -p 4444'
-send() { local host=$1; shift; cat -- "$@" | ncat "$host" 4444; }
+send() {
+  local host=$1
+  shift
+  cat -- "$@" | ncat "$host" 4444
+}
 
 ### mixer for audio
 alias mixer='alsamixer'
