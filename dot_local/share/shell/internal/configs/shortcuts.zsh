@@ -40,8 +40,7 @@ bindkey '^[[13;5u' autosuggest-accept
 bindkey '^[[1;5C' accept-suggestion-to-space # Ctrl + Right
 bindkey '^[[1;5D' backward-word # Ctrl + Left
 
-bindkey '^H' backward-kill-word # ctrl+backspace to kill word
-bindkey '^[[3;5~' kill-word     # ctrl+delete to kill word
+bindkey '^[[3;5~' kill-word # ctrl+delete to kill word
 
 copy-lbuffer() {
   echo -n "$LBUFFER" | xcp && LBUFFER=''
