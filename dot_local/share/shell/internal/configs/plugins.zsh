@@ -9,6 +9,7 @@ local ASYNC_PLUGINS=(
   "$folder/fzf"                                # add support to fzf keybindings (ctrl+t, alt+c,ctrl+r)
   "zsh-users/zsh-autosuggestions.git"          # virtual suggestions
   "zdharma-continuum/fast-syntax-highlighting" # fast syntax highlighting
+  "wbingli/zsh-claudecode-completion"          # zsh claude autocomplete support
   "romkatv/zsh-defer"                          # defer loading of plugins until after the prompt is shown
   "ppcamp/zsh-fzf-rg"                          # rg+fzf search widget with live preview
   "$folder/zoxide"                             # zoxide (cd improved) integration and init
