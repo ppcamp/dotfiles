@@ -78,6 +78,7 @@ alias table='column -t'
 
 alias now='date +"%Y-%m-%dT%H:%M:%SZ"'
 alias nowdate='date +"%Y-%m-%d"'
+alias cdate='date +%Y-%m-%d'
 
 ### open files
 # see https://pt.linux-console.net/?p=19677
@@ -194,3 +195,27 @@ alias mixer='alsamixer'
 
 ### visidata
 alias visidata='uvx visidata'
+
+### psql CLI
+alias psql='psql $DATABASE_URI'
+
+### hl: json log to human log
+alias hl='HL_PAGER="less -RS" hl'
+
+### claude
+alias c='claude'
+alias cc='claude -c'
+alias cr='claude -r'
+alias crr='claude --fork-session -r'
+
+### (real)path
+alias path='realpath'
+
+### timeit
+alias timeit='/usr/bin/time -v'
+
+### herdr TUI app
+alias hr='herdr'
+
+### claude shortcut export using gopass
+myclaude() { export CLAUDE_CODE_OAUTH_TOKEN="$(gopass --password personal/claude)" }
